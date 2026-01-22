@@ -1,0 +1,13 @@
+fastapi
+pydantic
+uvicorn
+sqlalchemy
+asyncpg
+redis
+pika
+azure-servicebus
+azure-storage-blob
+azure-functions
+requests
+streamlit
+pydantic
